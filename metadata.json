@@ -1,0 +1,6 @@
+{
+  "name": "Weeknight Whisk",
+  "description": "Ten reliable weeknight dishes built for real kitchens, small phones, and that quiet \"I made that\" moment at the table.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

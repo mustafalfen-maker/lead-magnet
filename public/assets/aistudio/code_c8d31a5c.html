@@ -1,0 +1,689 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Creamy Tomato Rigatoni — Weeknight Whisk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E09F3E',
+        'light-primary': '#6E1534',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C2D4A',
+        'light-on-primary-container': '#FFABBD',
+        'light-secondary': '#82505B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBECA',
+        'light-on-secondary-container': '#7B4A55',
+        'light-tertiary': '#503200',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6F4700',
+        'light-on-tertiary-container': '#F9B552',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F8',
+        'light-on-background': '#1C1B1C',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#DDD9D9',
+        'light-surface-bright': '#FDF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F2F2',
+        'light-surface-container': '#F1EDED',
+        'light-surface-container-high': '#ECE7E7',
+        'light-surface-container-highest': '#E6E1E1',
+        'light-on-surface': '#1C1B1C',
+        'light-surface-variant': '#F8DCE0',
+        'light-on-surface-variant': '#554245',
+        'light-outline': '#887275',
+        'light-outline-variant': '#DBC0C4',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0F0',
+        'light-inverse-primary': '#FFB1C2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB1C2',
+        'dark-on-primary': '#620A2B',
+        'dark-primary-container': '#8C2D4A',
+        'dark-on-primary-container': '#FFABBD',
+        'dark-secondary': '#F5B6C2',
+        'dark-on-secondary': '#4D232E',
+        'dark-secondary-container': '#673944',
+        'dark-on-secondary-container': '#E2A5B1',
+        'dark-tertiary': '#FEB956',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#6F4700',
+        'dark-on-tertiary-container': '#F9B552',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E6E1E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0F0E0E',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-surface-container-highest': '#363435',
+        'dark-on-surface': '#E6E1E1',
+        'dark-surface-variant': '#554245',
+        'dark-on-surface-variant': '#DBC0C4',
+        'dark-outline': '#A38B8F',
+        'dark-outline-variant': '#554245',
+        'dark-inverse-surface': '#E6E1E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#9F3C58',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[480px] mx-auto px-page-margin pb-gutter-xl flex flex-col gap-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Contextual Header + Step Progress -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant pt-gutter-md pb-gutter-sm flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <a href="../recipe-index/RecipeIndex.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">All 10</span>
+        </a>
+
+        <span id="recipe-number-badge" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Recipe 01 / 10</span>
+
+        <button id="share-btn" type="button" aria-label="Copy recipe link" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">ios_share</span>
+        </button>
+      </div>
+
+      <!-- Sticky Step Progress Bar -->
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="flex-1 h-1.5 rounded-full bg-light-surface-container-high overflow-hidden">
+          <div id="step-progress-bar" class="h-full bg-light-primary rounded-full transition-colors duration-state-change" style="width: 0%;"></div>
+        </div>
+        <span id="step-progress-text" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums shrink-0">0 of 5 steps done</span>
+      </div>
+    </header>
+
+    <!-- Share Toast -->
+    <div id="share-toast" class="hidden rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-2 text-center">
+      <span data-design-text-token="label-sm" class="font-label text-label-sm">Link copied — anyone can open it, no login needed</span>
+    </div>
+
+    <!-- Dish Hero & Editorial Note -->
+    <main class="flex flex-col gap-gutter-xl">
+      <section class="flex flex-col gap-gutter-md">
+        <div class="overflow-hidden rounded-sm bg-light-surface-container-low">
+          <img id="recipe-image" src="https://lh3.googleusercontent.com/aida/ALJJyrBuYKtB3gntbPq-ZLg_VGzUfyV8QndwvpoUFJ8zf0srfyexyoR3s0ks-MJui0l7UcDM1R6WLacYwI7xcXbPIp-G0V--GcfQxYB3MaVjPvwrEmYXFQLfXjd77RdRS1fWp0Fr6l7opZ4yf77y_OAI7HglijK9ZgxWW_QmXyA5Q2pA74TrDy499ay5jL4jjZ0uQZxuJrpP0vRnB8Ds9Npx5w4IZxHjsbxlzO_vgXT8vJMeXKaMnC3mrcMaces" alt="Creamy Tomato Rigatoni" class="w-full aspect-[4/3] object-cover">
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 id="recipe-title" data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Creamy Tomato Rigatoni</h1>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <span id="recipe-time" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface bg-light-surface-container-low border border-light-outline-variant px-3 py-1 rounded-full tabular-nums">25 min</span>
+            <div id="servings-stepper" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low border border-light-outline-variant px-1.5 py-0.5 rounded-full">
+              <button id="servings-dec" type="button" aria-label="Decrease servings" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-light-on-surface hover:bg-light-surface-container-high disabled:opacity-40 disabled:cursor-not-allowed transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">remove</span>
+              </button>
+              <span id="recipe-servings" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface tabular-nums px-1">Serves 2</span>
+              <button id="servings-inc" type="button" aria-label="Increase servings" class="inline-flex items-center justify-center w-6 h-6 rounded-full text-light-on-surface hover:bg-light-surface-container-high disabled:opacity-40 disabled:cursor-not-allowed transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">add</span>
+              </button>
+            </div>
+            <span id="recipe-difficulty" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant bg-light-surface-container-low border border-light-outline-variant px-3 py-1 rounded-full">Easy</span>
+          </div>
+
+          <p id="recipe-intro" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+            Velvety tomato sauce emulsified with starchy pasta water, sweet garlic, and a splash of cream. Twenty-five minutes from dry pasta to a restaurant-worthy bowl.
+          </p>
+        </div>
+      </section>
+
+      <!-- Ingredients Checklist -->
+      <section class="flex flex-col gap-gutter-md bg-light-surface-container-low p-gutter-md rounded-sm border border-light-outline-variant">
+        <div class="flex items-baseline justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Ingredients</h2>
+          <span id="ingredient-count" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">0 of 7 checked</span>
+        </div>
+
+        <fieldset id="ingredients-list" data-component-id="checkbox-group" data-component-type="checkbox" data-component-variant="group" class="flex flex-col divide-y divide-light-outline-variant">
+          <legend class="sr-only">Ingredients</legend>
+          <!-- Populated dynamically or default 01 -->
+        </fieldset>
+      </section>
+
+      <!-- Detailed Step-by-Step Instructions -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Step-by-Step</h2>
+        <ol id="steps-list" class="flex flex-col gap-gutter-md">
+          <!-- Populated dynamically or default 01 -->
+        </ol>
+      </section>
+
+      <!-- Next Recipe Link -->
+      <section class="border-t border-light-outline-variant pt-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="../recipe-index/RecipeIndex.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary">Back to all 10</a>
+        <a id="next-recipe-link" href="#02" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span id="next-recipe-label" data-design-text-token="label-lg">Next: 02 Spaghetti</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </section>
+    </main>
+
+  </div>
+
+  <script data-stitch-original-script="e4438acadd73bc65===../../images/dish_01_rigatoni.jpg|||e9f46d489db9ff91===../../images/dish_02_spaghetti.jpg|||9e629097036fff04===../../images/dish_03_lemon_chicken.jpg|||aa510ecdb9bca00e===../../images/dish_04_bean_tacos.jpg|||151bc09884d2e911===../../images/dish_05_berry_cups.jpg|||5fc14843bc1740a3===../../images/dish_06_ranch_wraps.jpg|||2725fb027f60d139===../../images/dish_07_steak_potatoes.jpg|||afd0989c895f1848===../../images/dish_08_salmon_sushi_bowl.jpg|||3490085df5120bab===../../images/dish_09_strawberry_cloud.jpg|||e66f6f1d989d02bc===../../images/dish_10_choc_cookies.jpg">
+    (function () {
+      const RECIPES = {
+        '01': {
+          title: 'Creamy Tomato Rigatoni',
+          time: '25 min',
+          servings: 'Serves 2',
+          difficulty: 'Easy',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBuYKtB3gntbPq-ZLg_VGzUfyV8QndwvpoUFJ8zf0srfyexyoR3s0ks-MJui0l7UcDM1R6WLacYwI7xcXbPIp-G0V--GcfQxYB3MaVjPvwrEmYXFQLfXjd77RdRS1fWp0Fr6l7opZ4yf77y_OAI7HglijK9ZgxWW_QmXyA5Q2pA74TrDy499ay5jL4jjZ0uQZxuJrpP0vRnB8Ds9Npx5w4IZxHjsbxlzO_vgXT8vJMeXKaMnC3mrcMaces',
+          intro: 'Velvety tomato sauce emulsified with starchy pasta water, sweet garlic, and a splash of cream. Twenty-five minutes from dry pasta to a restaurant-worthy bowl.',
+          ingredients: [
+            '225g (8 oz) rigatoni pasta',
+            '2 tbsp extra-virgin olive oil',
+            '4 cloves garlic, thinly sliced',
+            '1/4 tsp crushed red pepper flakes',
+            '1 can (400g) crushed San Marzano tomatoes',
+            '1/3 cup heavy cream',
+            '1/3 cup freshly grated parmesan, plus basil leaves'
+          ],
+          steps: [
+            { verb: 'Boil', text: 'Bring a large pot of generously salted water to a boil. Cook rigatoni for 2 minutes less than package directions so it finishes in the sauce.' },
+            { verb: 'Sizzle', text: 'Warm olive oil in a deep skillet over medium heat. Add sliced garlic and red pepper flakes, stirring for 90 seconds until fragrant and pale gold.' },
+            { verb: 'Simmer', text: 'Pour in the crushed tomatoes and 1/2 tsp kosher salt. Simmer briskly for 8 minutes, stirring occasionally, until thickened and glossy.' },
+            { verb: 'Emulsify', text: 'Lower the heat to gentle. Stir in the heavy cream, then transfer the rigatoni directly into the skillet along with 1/3 cup starchy pasta water.' },
+            { verb: 'Finish', text: 'Toss vigorously for 2 minutes until the sauce clings to every ridge. Remove from heat, fold in parmesan and torn basil, and serve warm.' }
+          ]
+        },
+        '02': {
+          title: 'Lemon Butter Spaghetti',
+          time: '15 min',
+          servings: 'Serves 2',
+          difficulty: 'Easy',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDm3GgpY1OmH6aWZ09H4eV_LPGt2iJ375Dzht4aYGYEupJoCtaXjxmtFGvEw8Js8G_pKg7MCdyYp2C-91FgPMqA3TAsCGger7fKkLLpfsiIBiHOuYE9bEB5dDxD-JtAtyKxWmOrO4lfNWcRy4yjnhal0soO2Lw7YhUQKu8Gi2AcYcoxz2ID0yjQ4Nx29eEiVyjn0JbnkfxZEctj6_M6hC2_R2qVifj6pTTmDVWGpapRRhL8T8_4-BUgPxrL9Q',
+          intro: 'Bright, silky, and weeknight-fast. Cold butter whisked with lemon zest and pasta water turns into a glossy glaze.',
+          ingredients: [
+            '200g spaghetti',
+            '3 tbsp unsalted butter, cubed',
+            '1 large lemon, zested and juiced',
+            '1/2 cup finely grated parmesan',
+            '1/2 tsp freshly cracked black pepper',
+            '2 tbsp chopped flat-leaf parsley'
+          ],
+          steps: [
+            { verb: 'Cook', text: 'Boil spaghetti in salted water until al dente, reserving 1/2 cup of the cooking water before draining.' },
+            { verb: 'Melt', text: 'In the warm pot off the heat, add cubed butter, lemon zest, and 1/4 cup pasta water.' },
+            { verb: 'Swirl', text: 'Add hot spaghetti and parmesan, tossing briskly so the cheese and butter form a smooth emulsion.' },
+            { verb: 'Brighten', text: 'Pour in fresh lemon juice, cracked black pepper, and parsley. Serve immediately with extra parmesan.' }
+          ]
+        },
+        '03': {
+          title: 'Lemon Chicken Tray Bake',
+          time: '35 min',
+          servings: 'Serves 3',
+          difficulty: 'Easy',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCf9vp2nBib7v6mWWRE6JVjIMJZ2yEOvI26J2XSVg-WLl8CeUK1Y-Hq6NUhYCZzqJEMgj_DFMdrgCDuqDL3qVhK-2-u7g-ornkQVP4qM7_I5d2sbFoeSAT3157vHF-n3kDv362IxNOf_rPjyd-n___AX_nShfVFpav_ohg71cnvn-NfsJPLkZwDax-Ljl9xnzT8wDSaD6Ke9xDQRQ4NyS-gKebI7LdGc_vsn9voA9zc2wMUx-ivg-e6_cYD6Zd-2zo',
+          intro: 'One sheet pan, crisp golden chicken skin, and jammy roasted tomatoes with almost zero cleanup.',
+          ingredients: [
+            '4 bone-in, skin-on chicken thighs',
+            '1 pint cherry tomatoes',
+            '1 lemon, thinly sliced into rounds',
+            '4 cloves garlic, smashed',
+            '2 tbsp olive oil & 4 sprigs fresh thyme'
+          ],
+          steps: [
+            { verb: 'Preheat', text: 'Heat oven to 425°F (220°C). Pat chicken thighs completely dry with paper towels and season both sides with salt and pepper.' },
+            { verb: 'Arrange', text: 'Toss tomatoes, garlic, lemon slices, and thyme with olive oil on a rimmed baking sheet. Nestle chicken thighs skin-side up on top.' },
+            { verb: 'Roast', text: 'Roast for 30 to 35 minutes until the chicken skin is deep golden and crisp and tomatoes burst.' },
+            { verb: 'Serve', text: 'Spoon the pan juices over the chicken and serve straight from the tray with crusty bread.' }
+          ]
+        },
+        '04': {
+          title: 'Crispy Black Bean Tacos',
+          time: '20 min',
+          servings: 'Serves 2',
+          difficulty: 'Easy',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDL8H0bobhkhyKNjaqQ0SZg93A-1thSWx4bQz_5haU2tVkg6MO70oIHD2GwG9Mbctvru7iU6W4EQNmuXNTgCvl47YO9zV3uDUZBGOva3k3_OtO-UNHV9NgchLj-qxy7Orh_j0Kx_iYMtXnM4r_61WH666uFxqhLJl8NVSYpbnaEZLocRZ56ZdPsXxrN2EJxzY7gRVXMpD-5LjOAOND2IX3mU5dVwv7Q1ugbW8I8pBJUChLugghEno6qqKvQpwI',
+          intro: 'Smashed cumin-spiced black beans fried in corn tortillas until the edges shatter with crunch.',
+          ingredients: [
+            '1 can (400g) black beans, drained',
+            '6 small corn tortillas',
+            '1/2 cup shredded Monterey Jack or queso fresco',
+            '1 tsp ground cumin & 1/2 tsp smoked paprika',
+            '1 avocado, sliced, plus pickled red onions & cilantro'
+          ],
+          steps: [
+            { verb: 'Mash', text: 'Warm black beans in a small skillet with cumin, paprika, and a splash of water. Lightly mash half the beans for a creamy binder.' },
+            { verb: 'Fill', text: 'Spoon beans and cheese onto half of each warm corn tortilla and fold over.' },
+            { verb: 'Crisp', text: 'Pan-fry in 1 tbsp oil over medium heat for 2 minutes per side until golden and crisp.' },
+            { verb: 'Top', text: 'Tuck in sliced avocado, pickled red onions, and fresh cilantro before serving.' }
+          ]
+        },
+        '05': {
+          title: 'Berry Cheesecake Yogurt Cups',
+          time: '10 min',
+          servings: 'Serves 2',
+          difficulty: 'No-Cook',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrB2OtXJntNomScJdUFA1j6W8A0Ovio0TaUvslMP18OFxL43zwrROfUSx3u9ZeA6YHg2_bbQpWt5R-FuWxmJ-ZNEwPU1kcSUNn0pyrVhn5rUCBXJ6YhV__R3-G4SWSfhJwpAB0xovTic4njiWl3LQ6yxiYI-2RL_9fPJ9oiFuBccMHGJbGUTbCvDWP_Jy_UJqThVmTiBAaJbCsqrYdqN7jYTe61y70qeW0GJ3WQFOfkzNUvfLx0a9Jcu0j45yks',
+          intro: 'Whipped cream cheese and Greek yogurt layered with jammy berries and buttery graham crumble.',
+          ingredients: [
+            '1 cup thick Greek yogurt',
+            '60g softened cream cheese',
+            '2 tbsp honey or maple syrup',
+            '1 cup mixed blackberries and raspberries',
+            '1/3 cup crushed graham crackers'
+          ],
+          steps: [
+            { verb: 'Whip', text: 'Beat cream cheese, Greek yogurt, honey, and a pinch of vanilla until completely smooth and airy.' },
+            { verb: 'Macerate', text: 'Lightly crush half the berries with a fork and stir with the remaining whole berries.' },
+            { verb: 'Layer', text: 'Spoon graham cracker crumble into two glasses, followed by whipped yogurt and berries.' }
+          ]
+        },
+        '06': {
+          title: 'Crispy Chicken Ranch Wraps',
+          time: '20 min',
+          servings: 'Serves 2',
+          difficulty: 'Easy',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrDTDTd-rYp8MMiDoOe-gWRFmEgXaXmrTGqFagJ5_iYZ1RLLMIydqzEftFGIUK84JUl72i8uAAxbDMYYHYvii4LpdnbVBFja6L63TY5iIlGezGHJoVy_yFGsQsBakLzspSJw4nfAdmP106Rox-HgUioYhg6_c6Pkjczx7FSRaxW6PcQT2-SHa9AFaQ5svNuZu695m-q0kpFgWPlexqrS9ppBiPqF8L28KumCpREuBA_PoA-9aKf4US4tL4bmZ_k',
+          intro: 'Crunchy pan-seared chicken tenders, crisp romaine, and cool herbed ranch tucked into a warm tortilla.',
+          ingredients: [
+            '250g chicken tenders',
+            '1/2 cup panko breadcrumbs',
+            '2 large flour tortillas',
+            '1 cup shredded romaine lettuce & halved cherry tomatoes',
+            '3 tbsp buttermilk ranch dressing'
+          ],
+          steps: [
+            { verb: 'Coat', text: 'Season chicken tenders, brush lightly with ranch, and press into panko breadcrumbs.' },
+            { verb: 'Crisp', text: 'Pan-fry in 2 tbsp oil over medium heat for 3 minutes per side until golden and cooked through.' },
+            { verb: 'Wrap', text: 'Layer romaine, tomatoes, sliced crispy chicken, and extra ranch down the center of warm tortillas, roll tightly, and halve.' }
+          ]
+        },
+        '07': {
+          title: 'Garlic Butter Steak & Golden Potatoes',
+          time: '30 min',
+          servings: 'Serves 2',
+          difficulty: 'Medium',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrBGzCX4IMVItP7bCcM0Paj08su95dYAq2LterVA5p0WPrhp_ogt6CBZIuwT_T-dVga_TTN3WSudoo6Va2ZKiSStRYTHZkxE0-aR_bIl4KJfmsrEmTkm-tx86_DfRB1CKxO_3WAAM_jNzZd15GfnTIMdrjRpU36OrYvD77lqXS4HHWLE-wI9p3DkIYPo1Gwr8E12n4ST7KAnVduUxMSWNPWkIS3eOJARxm3kKKh4aEydsJmCaWbJhas9AQyW7gcFKO4p',
+          intro: 'Basted ribeye with crisp rosemary potatoes—steakhouse energy on a Tuesday night.',
+          ingredients: [
+            '1 thick-cut ribeye or strip steak (350g)',
+            '400g baby gold potatoes, halved',
+            '3 tbsp unsalted butter',
+            '4 cloves garlic & 2 sprigs rosemary',
+            'Flaky sea salt & black pepper'
+          ],
+          steps: [
+            { verb: 'Roast', text: 'Toss halved potatoes with olive oil, salt, and rosemary; roast at 425°F (220°C) for 25 minutes until golden.' },
+            { verb: 'Sear', text: 'Sear salted steak in a hot cast-iron skillet for 3 minutes until a deep crust forms, then flip.' },
+            { verb: 'Baste', text: 'Add butter, smashed garlic, and rosemary. Tilt the pan and spoon foaming butter over the steak for 2 minutes.' },
+            { verb: 'Rest', text: 'Rest steak for 5 minutes before slicing against the grain alongside the crisp potatoes.' }
+          ]
+        },
+        '08': {
+          title: 'Cooked Salmon Sushi Bowls',
+          time: '25 min',
+          servings: 'Serves 2',
+          difficulty: 'Easy',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrCCuf1ndelDenfzEH1SHnsUxVaj7uPeeKN9lR52Vh7Dm0SkmGkys3hVvgXyIHaoNmJoIANgVsWVPxa_XOJZrDHKg54iNwBIXzox5XQarWhgC2RXo4uMOHNcAwNeVQm6zoDv1TleQu6LoXCdGZLH1FBqvWXua6DIc5MShthVpLOLPcP1DUZCNQJnz7TVtAsl2jVDRHBv-IWw1_hjc935rRom4ZmT_i19d21ELGZCcK5vP8WZTgpY7mW2v1qKiCRdQ4gRHCbc',
+          intro: 'Flaky tamari-glazed baked salmon over warm sushi rice with crisp cucumber and creamy avocado.',
+          ingredients: [
+            '2 salmon fillets',
+            '2 tbsp soy sauce or tamari & 1 tbsp honey',
+            '2 cups cooked short-grain rice',
+            '1/2 cucumber, thinly sliced & 1/2 avocado',
+            'Toasted sesame seeds & spicy mayo'
+          ],
+          steps: [
+            { verb: 'Glaze', text: 'Brush salmon fillets with soy sauce and honey. Bake or air-fry at 400°F (200°C) for 10 to 12 minutes until flaky.' },
+            { verb: 'Base', text: 'Divide warm rice between two bowls and drizzle with a splash of rice vinegar.' },
+            { verb: 'Assemble', text: 'Top with glazed salmon, cucumber, avocado, sesame seeds, and a drizzle of spicy mayo.' }
+          ]
+        },
+        '09': {
+          title: 'Strawberry Banana Cloud',
+          time: '10 min',
+          servings: 'Serves 2',
+          difficulty: 'No-Cook',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrD1k7nVVd7KcYz30hS34ppLSQlgmTiHOV2XZW6icyQjqA6_sVsHoHcewWE7m9-A0KIkV5_4KPz1epeDLFEtmb5AdMLMPKR7WOLatA_qeBNwfDgKn9SKQ95WdptAesVVo5kSLuEhQvTYV8ESLQyPU9n8Yp5iNmZ7PCa7-DFmb5jDWHcLcTWTmMY8Ia3v-FH4swx5obBmpa4fCDT8CV9P5YZxlvMHnlB5gACnZuH3KQjCS6q2S7SqErRwPKtnI0lQPZbdpAI',
+          intro: 'Light-as-air whipped cream folded with sweet ripe strawberries and chilled banana slices.',
+          ingredients: [
+            '1/2 cup cold heavy whipping cream',
+            '1 tbsp powdered sugar',
+            '1 cup fresh strawberries, sliced',
+            '1 ripe banana, sliced into coins',
+            '1/2 tsp pure vanilla extract'
+          ],
+          steps: [
+            { verb: 'Whip', text: 'Whisk cold heavy cream, powdered sugar, and vanilla until soft, billowy peaks form.' },
+            { verb: 'Fold', text: 'Gently fold in half the sliced strawberries so pink ribbons swirl through the cream.' },
+            { verb: 'Serve', text: 'Spoon into coupe glasses and crown with banana coins and remaining strawberries.' }
+          ]
+        },
+        '10': {
+          title: 'Salted Chocolate Chunk Cookies',
+          time: '30 min',
+          servings: 'Makes 10',
+          difficulty: 'Easy',
+          image: 'https://lh3.googleusercontent.com/aida/ALJJyrAtNYPmu83WOd48J38LZRzk-Fmlq0J8qKftkQRutHUX0gNutqCmk2ST1s14mwkoIUVhJ1oESKM2peOI3GUwHop6PkgwIjZooJVcHym6lwY7Nu__7n80B5nvmeKID6ZKkgeGAQsmwqmaKPgdPdtv_cTGOFitjLDphm2adI4Ahm1TP8edwQjWm8gtOvbfDJKmVuh3yhAb5-dAUU_WXX3Pw7diUOcHdAxGEUdndKmWLVpsHbveCvblp7blZGExoBHGyQ',
+          intro: 'Brown-butter edges, gooey dark chocolate puddles, and a crisp sprinkle of flaky sea salt.',
+          ingredients: [
+            '1/2 cup (115g) unsalted butter, melted',
+            '1/2 cup packed dark brown sugar & 1/3 cup white sugar',
+            '1 large egg & 1 tsp vanilla extract',
+            '1 1/4 cups all-purpose flour & 1/2 tsp baking soda',
+            '150g dark chocolate, chopped into chunks, plus flaky sea salt'
+          ],
+          steps: [
+            { verb: 'Whisk', text: 'Whisk melted butter with brown and white sugars for 1 minute until glossy, then beat in the egg and vanilla.' },
+            { verb: 'Fold', text: 'Stir in flour, baking soda, and 1/2 tsp salt until just combined, then fold in dark chocolate chunks.' },
+            { verb: 'Bake', text: 'Scoop onto a parchment-lined sheet and bake at 350°F (175°C) for 10 to 11 minutes until edges are golden.' },
+            { verb: 'Salt', text: 'Finish with a pinch of flaky sea salt while warm and cool on the sheet for 5 minutes.' }
+          ]
+        }
+      };
+
+      let activeRecipe = RECIPES['01'];
+      let baseServings = 2;
+      let servingsPrefix = 'Serves ';
+      let currentServings = 2;
+
+      function parseServings(label) {
+        const match = label.match(/^(.*?)(\d+)\s*$/);
+        if (!match) return { prefix: 'Serves ', count: 2 };
+        return { prefix: match[1], count: parseInt(match[2], 10) };
+      }
+
+      function formatAmount(val) {
+        if (val >= 20) {
+          return String(Math.round(val));
+        }
+        const whole = Math.floor(val + 1e-6);
+        const frac = val - whole;
+        const fractions = [
+          [0, ''],
+          [0.25, '1/4'],
+          [1 / 3, '1/3'],
+          [0.5, '1/2'],
+          [2 / 3, '2/3'],
+          [0.75, '3/4'],
+          [1, '']
+        ];
+        let best = fractions[0];
+        let minDiff = Infinity;
+        for (const f of fractions) {
+          const d = Math.abs(frac - f[0]);
+          if (d < minDiff) {
+            minDiff = d;
+            best = f;
+          }
+        }
+        if (minDiff <= 0.09) {
+          if (best[0] === 1) return String(whole + 1);
+          if (best[1] === '') return String(whole);
+          return whole > 0 ? whole + ' ' + best[1] : best[1];
+        }
+        const rounded = Math.round(val * 10) / 10;
+        return Number.isInteger(rounded) ? String(rounded) : String(rounded);
+      }
+
+      function scaleIngredient(text, factor) {
+        if (Math.abs(factor - 1) < 1e-6) return text;
+        return text.replace(/(\d+\s+\d+\/\d+|\d+\/\d+|\d+(?:\.\d+)?)/g, (token) => {
+          let num = 0;
+          if (token.includes(' ')) {
+            const parts = token.split(/\s+/);
+            const fracParts = parts[1].split('/');
+            num = parseFloat(parts[0]) + parseFloat(fracParts[0]) / parseFloat(fracParts[1]);
+          } else if (token.includes('/')) {
+            const fracParts = token.split('/');
+            num = parseFloat(fracParts[0]) / parseFloat(fracParts[1]);
+          } else {
+            num = parseFloat(token);
+          }
+          if (Number.isNaN(num)) return token;
+          return formatAmount(num * factor);
+        });
+      }
+
+      function updateServingsUI() {
+        const decBtn = document.getElementById('servings-dec');
+        const incBtn = document.getElementById('servings-inc');
+        document.getElementById('recipe-servings').textContent = servingsPrefix + currentServings;
+        decBtn.disabled = currentServings <= 1;
+        incBtn.disabled = currentServings >= 24;
+
+        const factor = currentServings / baseServings;
+        const textNodes = document.querySelectorAll('.ing-text');
+        activeRecipe.ingredients.forEach((raw, idx) => {
+          if (textNodes[idx]) {
+            textNodes[idx].textContent = scaleIngredient(raw, factor);
+          }
+        });
+      }
+
+      function getActiveId() {
+        const hash = window.location.hash.replace('#', '');
+        return RECIPES[hash] ? hash : '01';
+      }
+
+      function renderRecipe(id) {
+        const recipe = RECIPES[id] || RECIPES['01'];
+        activeRecipe = recipe;
+        const parsed = parseServings(recipe.servings);
+        baseServings = parsed.count;
+        servingsPrefix = parsed.prefix;
+        currentServings = parsed.count;
+
+        const nextNum = String((parseInt(id, 10) % 10) + 1).padStart(2, '0');
+        const nextRecipe = RECIPES[nextNum];
+
+        document.title = recipe.title + ' — Weeknight Whisk';
+        document.getElementById('recipe-number-badge').textContent = 'Recipe ' + id + ' / 10';
+        document.getElementById('recipe-image').src = recipe.image;
+        document.getElementById('recipe-image').alt = recipe.title;
+        document.getElementById('recipe-title').textContent = recipe.title;
+        document.getElementById('recipe-time').textContent = recipe.time;
+        document.getElementById('recipe-difficulty').textContent = recipe.difficulty;
+        document.getElementById('recipe-intro').textContent = recipe.intro;
+
+        document.getElementById('next-recipe-link').href = '#' + nextNum;
+        document.getElementById('next-recipe-label').textContent = 'Next: ' + nextNum + ' ' + nextRecipe.title.split(' ').slice(0, 2).join(' ');
+
+        const ingList = document.getElementById('ingredients-list');
+        ingList.innerHTML = '<legend class="sr-only">Ingredients</legend>';
+        recipe.ingredients.forEach((item, idx) => {
+          const label = document.createElement('label');
+          label.className = 'flex items-center gap-gutter-md py-2.5 cursor-pointer select-none';
+          label.innerHTML =
+            '<input type="checkbox" name="ing-' + idx + '" class="ing-check w-5 h-5 rounded-sm border-light-outline text-light-primary focus:ring-light-primary focus:ring-offset-0 bg-light-surface-container-lowest transition-colors duration-state-change">' +
+            '<span data-design-text-token="body-md" class="ing-text font-body text-body-md text-light-on-surface">' + item + '</span>';
+          ingList.appendChild(label);
+        });
+
+        const stepsList = document.getElementById('steps-list');
+        stepsList.innerHTML = '';
+        recipe.steps.forEach((step, idx) => {
+          const stepNum = String(idx + 1).padStart(2, '0');
+          const li = document.createElement('li');
+          li.className = 'step-card flex items-start gap-gutter-md p-gutter-md rounded-sm bg-light-surface-container-low border border-light-outline-variant transition-colors duration-state-change';
+          li.innerHTML =
+            '<button type="button" aria-pressed="false" aria-label="Mark step ' + stepNum + ' done" class="step-toggle mt-0.5 w-7 h-7 rounded-full border border-light-primary text-light-primary flex items-center justify-center shrink-0 transition-colors duration-state-change">' +
+              '<span data-design-text-token="mono-md" class="step-num font-mono text-mono-md tabular-nums">' + stepNum + '</span>' +
+            '</button>' +
+            '<div class="flex flex-col gap-gutter-xs">' +
+              '<span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">' + step.verb + '</span>' +
+              '<p data-design-text-token="body-md" class="step-body font-body text-body-md text-light-on-surface-variant text-pretty">' + step.text + '</p>' +
+            '</div>';
+          stepsList.appendChild(li);
+        });
+
+        updateServingsUI();
+        bindInteractions(recipe.ingredients.length, recipe.steps.length);
+      }
+
+      document.getElementById('servings-dec').addEventListener('click', () => {
+        if (currentServings > 1) {
+          currentServings -= 1;
+          updateServingsUI();
+        }
+      });
+
+      document.getElementById('servings-inc').addEventListener('click', () => {
+        if (currentServings < 24) {
+          currentServings += 1;
+          updateServingsUI();
+        }
+      });
+
+      function bindInteractions(totalIng, totalSteps) {
+        const ingChecks = document.querySelectorAll('.ing-check');
+        const ingCountEl = document.getElementById('ingredient-count');
+
+        function updateIng() {
+          const checked = document.querySelectorAll('.ing-check:checked').length;
+          ingCountEl.textContent = checked + ' of ' + totalIng + ' checked';
+        }
+
+        ingChecks.forEach((cb) => {
+          cb.addEventListener('change', () => {
+            const text = cb.parentElement.querySelector('.ing-text');
+            if (cb.checked) {
+              text.classList.add('line-through', 'text-light-on-surface-variant');
+              text.classList.remove('text-light-on-surface');
+            } else {
+              text.classList.remove('line-through', 'text-light-on-surface-variant');
+              text.classList.add('text-light-on-surface');
+            }
+            updateIng();
+          });
+        });
+        updateIng();
+
+        const stepToggles = document.querySelectorAll('.step-toggle');
+        const progressBar = document.getElementById('step-progress-bar');
+        const progressText = document.getElementById('step-progress-text');
+
+        function updateSteps() {
+          const done = document.querySelectorAll('.step-toggle[aria-pressed="true"]').length;
+          const pct = totalSteps > 0 ? Math.round((done / totalSteps) * 100) : 0;
+          progressBar.style.width = pct + '%';
+          progressText.textContent = done + ' of ' + totalSteps + ' steps done';
+        }
+
+        stepToggles.forEach((btn, idx) => {
+          const stepNum = String(idx + 1).padStart(2, '0');
+          btn.addEventListener('click', () => {
+            const isDone = btn.getAttribute('aria-pressed') === 'true';
+            const nextDone = !isDone;
+            btn.setAttribute('aria-pressed', nextDone ? 'true' : 'false');
+            const card = btn.closest('.step-card');
+            if (nextDone) {
+              btn.classList.add('bg-light-primary', 'text-light-on-primary');
+              btn.classList.remove('text-light-primary');
+              btn.innerHTML = '<span class="material-symbols-outlined text-[16px]" aria-hidden="true">check</span>';
+              card.classList.add('bg-light-surface-container');
+              card.classList.remove('bg-light-surface-container-low');
+            } else {
+              btn.classList.remove('bg-light-primary', 'text-light-on-primary');
+              btn.classList.add('text-light-primary');
+              btn.innerHTML = '<span data-design-text-token="mono-md" class="step-num font-mono text-mono-md tabular-nums">' + stepNum + '</span>';
+              card.classList.remove('bg-light-surface-container');
+              card.classList.add('bg-light-surface-container-low');
+            }
+            updateSteps();
+          });
+        });
+        updateSteps();
+      }
+
+      document.getElementById('share-btn').addEventListener('click', () => {
+        const toast = document.getElementById('share-toast');
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 2600);
+      });
+
+      window.addEventListener('hashchange', () => {
+        renderRecipe(getActiveId());
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      renderRecipe(getActiveId());
+    })();
+  </script>
+
+
+</body></html>

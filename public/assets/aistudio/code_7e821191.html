@@ -1,0 +1,374 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Weeknight 10 — Weeknight Whisk</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E09F3E',
+        'light-primary': '#6E1534',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C2D4A',
+        'light-on-primary-container': '#FFABBD',
+        'light-secondary': '#82505B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEBECA',
+        'light-on-secondary-container': '#7B4A55',
+        'light-tertiary': '#503200',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#6F4700',
+        'light-on-tertiary-container': '#F9B552',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF8F8',
+        'light-on-background': '#1C1B1C',
+        'light-surface': '#FDF8F8',
+        'light-surface-dim': '#DDD9D9',
+        'light-surface-bright': '#FDF8F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F2F2',
+        'light-surface-container': '#F1EDED',
+        'light-surface-container-high': '#ECE7E7',
+        'light-surface-container-highest': '#E6E1E1',
+        'light-on-surface': '#1C1B1C',
+        'light-surface-variant': '#F8DCE0',
+        'light-on-surface-variant': '#554245',
+        'light-outline': '#887275',
+        'light-outline-variant': '#DBC0C4',
+        'light-inverse-surface': '#313030',
+        'light-inverse-on-surface': '#F4F0F0',
+        'light-inverse-primary': '#FFB1C2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB1C2',
+        'dark-on-primary': '#620A2B',
+        'dark-primary-container': '#8C2D4A',
+        'dark-on-primary-container': '#FFABBD',
+        'dark-secondary': '#F5B6C2',
+        'dark-on-secondary': '#4D232E',
+        'dark-secondary-container': '#673944',
+        'dark-on-secondary-container': '#E2A5B1',
+        'dark-tertiary': '#FEB956',
+        'dark-on-tertiary': '#452B00',
+        'dark-tertiary-container': '#6F4700',
+        'dark-on-tertiary-container': '#F9B552',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141313',
+        'dark-on-background': '#E6E1E1',
+        'dark-surface': '#141313',
+        'dark-surface-dim': '#141313',
+        'dark-surface-bright': '#3A3939',
+        'dark-surface-container-lowest': '#0F0E0E',
+        'dark-surface-container-low': '#1C1B1C',
+        'dark-surface-container': '#201F20',
+        'dark-surface-container-high': '#2B2A2A',
+        'dark-surface-container-highest': '#363435',
+        'dark-on-surface': '#E6E1E1',
+        'dark-surface-variant': '#554245',
+        'dark-on-surface-variant': '#DBC0C4',
+        'dark-outline': '#A38B8F',
+        'dark-outline-variant': '#554245',
+        'dark-inverse-surface': '#E6E1E1',
+        'dark-inverse-on-surface': '#313030',
+        'dark-inverse-primary': '#9F3C58',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[480px] mx-auto px-page-margin py-gutter-lg flex flex-col gap-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Navigation Bar -->
+    <header class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+      <a href="../cookbook-cover/CookbookCover.html" class="inline-flex items-center gap-gutter-xs text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg" class="font-label text-label-lg">Cover</span>
+      </a>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Weeknight Whisk</span>
+    </header>
+
+    <!-- Index Title & Filter Chips -->
+    <section class="flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">The Weeknight 10</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">Pick a craving for tonight. Every recipe opens straight to ingredients and steps.</p>
+      </div>
+
+      <!-- Filter Chips -->
+      <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter recipes">
+        <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-sm">All 10</span>
+        </button>
+        <button type="button" data-filter="savory" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high">
+          <span data-design-text-token="label-sm">Savory</span>
+        </button>
+        <button type="button" data-filter="sweet" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high">
+          <span data-design-text-token="label-sm">Sweet</span>
+        </button>
+        <button type="button" data-filter="quick" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high">
+          <span data-design-text-token="label-sm">Under 25m</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Compact Pantry List of 10 Recipes -->
+    <main>
+      <nav aria-label="10 Weeknight Recipes">
+        <ul id="recipe-list" data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="divide-y divide-light-outline-variant border-y border-light-outline-variant">
+          <li class="recipe-row" data-category="savory" data-quick="true">
+            <a href="../recipe-detail/RecipePage.html#01" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">01</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBuYKtB3gntbPq-ZLg_VGzUfyV8QndwvpoUFJ8zf0srfyexyoR3s0ks-MJui0l7UcDM1R6WLacYwI7xcXbPIp-G0V--GcfQxYB3MaVjPvwrEmYXFQLfXjd77RdRS1fWp0Fr6l7opZ4yf77y_OAI7HglijK9ZgxWW_QmXyA5Q2pA74TrDy499ay5jL4jjZ0uQZxuJrpP0vRnB8Ds9Npx5w4IZxHjsbxlzO_vgXT8vJMeXKaMnC3mrcMaces" alt="Creamy Tomato Rigatoni" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Creamy Tomato Rigatoni</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="savory" data-quick="true">
+            <a href="../recipe-detail/RecipePage.html#02" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">02</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDm3GgpY1OmH6aWZ09H4eV_LPGt2iJ375Dzht4aYGYEupJoCtaXjxmtFGvEw8Js8G_pKg7MCdyYp2C-91FgPMqA3TAsCGger7fKkLLpfsiIBiHOuYE9bEB5dDxD-JtAtyKxWmOrO4lfNWcRy4yjnhal0soO2Lw7YhUQKu8Gi2AcYcoxz2ID0yjQ4Nx29eEiVyjn0JbnkfxZEctj6_M6hC2_R2qVifj6pTTmDVWGpapRRhL8T8_4-BUgPxrL9Q" alt="Lemon Butter Spaghetti" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Lemon Butter Spaghetti</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">15m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="savory" data-quick="false">
+            <a href="../recipe-detail/RecipePage.html#03" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">03</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCf9vp2nBib7v6mWWRE6JVjIMJZ2yEOvI26J2XSVg-WLl8CeUK1Y-Hq6NUhYCZzqJEMgj_DFMdrgCDuqDL3qVhK-2-u7g-ornkQVP4qM7_I5d2sbFoeSAT3157vHF-n3kDv362IxNOf_rPjyd-n___AX_nShfVFpav_ohg71cnvn-NfsJPLkZwDax-Ljl9xnzT8wDSaD6Ke9xDQRQ4NyS-gKebI7LdGc_vsn9voA9zc2wMUx-ivg-e6_cYD6Zd-2zo" alt="Lemon Chicken Tray Bake" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Lemon Chicken Tray Bake</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">35m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="savory" data-quick="true">
+            <a href="../recipe-detail/RecipePage.html#04" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">04</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDL8H0bobhkhyKNjaqQ0SZg93A-1thSWx4bQz_5haU2tVkg6MO70oIHD2GwG9Mbctvru7iU6W4EQNmuXNTgCvl47YO9zV3uDUZBGOva3k3_OtO-UNHV9NgchLj-qxy7Orh_j0Kx_iYMtXnM4r_61WH666uFxqhLJl8NVSYpbnaEZLocRZ56ZdPsXxrN2EJxzY7gRVXMpD-5LjOAOND2IX3mU5dVwv7Q1ugbW8I8pBJUChLugghEno6qqKvQpwI" alt="Crispy Black Bean Tacos" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Crispy Black Bean Tacos</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">20m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="sweet" data-quick="true">
+            <a href="../recipe-detail/RecipePage.html#05" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">05</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDevPNqUyXSkwWL1_Nc2oXdK8o1ud1i3_f3pm75HjQbHXhgfPYp2G2rnvd6__KaGg7emVYxRF35ot3QzvtgaeKfMbmEpV-JgiJohtQPl5kcdaXKJFUEOxFoklmUJro3vhahXF61fgrX_OJMnekR_kuro6JorK3l1cq_k6i2Cxbj9BD-OLt6Xv_3rHv_lRn4lNZB5V0sor1fpaHaMweksw5K_exR7bFJ4RfrwyC6A3iNDQvVvVUxp0P-D5YYHqk" alt="Berry Cheesecake Yogurt Cups" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Berry Cheesecake Yogurt Cups</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">10m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="savory" data-quick="true">
+            <a href="../recipe-detail/RecipePage.html#06" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">06</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTDTd-rYp8MMiDoOe-gWRFmEgXaXmrTGqFagJ5_iYZ1RLLMIydqzEftFGIUK84JUl72i8uAAxbDMYYHYvii4LpdnbVBFja6L63TY5iIlGezGHJoVy_yFGsQsBakLzspSJw4nfAdmP106Rox-HgUioYhg6_c6Pkjczx7FSRaxW6PcQT2-SHa9AFaQ5svNuZu695m-q0kpFgWPlexqrS9ppBiPqF8L28KumCpREuBA_PoA-9aKf4US4tL4bmZ_k" alt="Crispy Chicken Ranch Wraps" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Crispy Chicken Ranch Wraps</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">20m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="savory" data-quick="false">
+            <a href="../recipe-detail/RecipePage.html#07" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">07</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBGzCX4IMVItP7bCcM0Paj08su95dYAq2LterVA5p0WPrhp_ogt6CBZIuwT_T-dVga_TTN3WSudoo6Va2ZKiSStRYTHZkxE0-aR_bIl4KJfmsrEmTkm-tx86_DfRB1CKxO_3WAAM_jNzZd15GfnTIMdrjRpU36OrYvD77lqXS4HHWLE-wI9p3DkIYPo1Gwr8E12n4ST7KAnVduUxMSWNPWkIS3eOJARxm3kKKh4aEydsJmCaWbJhas9AQyW7gcFKO4p" alt="Garlic Butter Steak and Golden Potatoes" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Garlic Butter Steak &amp; Golden Potatoes</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">30m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="savory" data-quick="true">
+            <a href="../recipe-detail/RecipePage.html#08" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">08</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCuf1ndelDenfzEH1SHnsUxVaj7uPeeKN9lR52Vh7Dm0SkmGkys3hVvgXyIHaoNmJoIANgVsWVPxa_XOJZrDHKg54iNwBIXzox5XQarWhgC2RXo4uMOHNcAwNeVQm6zoDv1TleQu6LoXCdGZLH1FBqvWXua6DIc5MShthVpLOLPcP1DUZCNQJnz7TVtAsl2jVDRHBv-IWw1_hjc935rRom4ZmT_i19d21ELGZCcK5vP8WZTgpY7mW2v1qKiCRdQ4gRHCbc" alt="Cooked Salmon Sushi Bowls" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Cooked Salmon Sushi Bowls</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">25m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="sweet" data-quick="true">
+            <a href="../recipe-detail/RecipePage.html#09" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">09</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1k7nVVd7KcYz30hS34ppLSQlgmTiHOV2XZW6icyQjqA6_sVsHoHcewWE7m9-A0KIkV5_4KPz1epeDLFEtmb5AdMLMPKR7WOLatA_qeBNwfDgKn9SKQ95WdptAesVVo5kSLuEhQvTYV8ESLQyPU9n8Yp5iNmZ7PCa7-DFmb5jDWHcLcTWTmMY8Ia3v-FH4swx5obBmpa4fCDT8CV9P5YZxlvMHnlB5gACnZuH3KQjCS6q2S7SqErRwPKtnI0lQPZbdpAI" alt="Strawberry Banana Cloud" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Strawberry Banana Cloud</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">10m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+
+          <li class="recipe-row" data-category="sweet" data-quick="false">
+            <a href="../recipe-detail/RecipePage.html#10" class="flex items-center justify-between gap-gutter-md py-3.5 hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums shrink-0">10</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD-EjeR_IsSFQBm85Ul8VlcvCTuDHkcSl38myuDgGKnmMuj1GOASfUVmVOJHllT8qYroA8ENvcUgpcvE49KvDu8RFV0w0SO9wZ5DIMm4YtFq31vfI0_bdBdbUV7LcTaVC_GMIVR7IhC_EzFGOdSSOCtGpXN_FmPAV7sLegzIk4NstojfxTXFa1vCLU2X4B5WtEfaUYHiVykMbp_wNkYeSycHx0twSP2wWgRL9wpEjxEjPDDgHixJ0TD5TstlqsAuw" alt="Salted Chocolate Chunk Cookies" class="w-11 h-11 rounded-full object-cover shrink-0 bg-light-surface-container">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-pretty">Salted Chocolate Chunk Cookies</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">30m</span>
+                <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="pt-gutter-sm text-center">
+      <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Weeknight Whisk · Cravings, cooked.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.filter-chip');
+      const rows = document.querySelectorAll('.recipe-row');
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const filter = chip.getAttribute('data-filter');
+
+          chips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              c.className = 'filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change';
+            } else {
+              c.className = 'filter-chip inline-flex items-center gap-gutter-xs px-3.5 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-high';
+            }
+          });
+
+          rows.forEach((row) => {
+            const cat = row.getAttribute('data-category');
+            const quick = row.getAttribute('data-quick') === 'true';
+            const show =
+              filter === 'all' ||
+              (filter === 'savory' && cat === 'savory') ||
+              (filter === 'sweet' && cat === 'sweet') ||
+              (filter === 'quick' && quick);
+            row.classList.toggle('hidden', !show);
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
